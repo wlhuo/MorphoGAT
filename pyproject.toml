@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morphogat"
+version = "0.1.0"
+description = "Morphology-aware graph attention for spatial protein inference"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dynamic = ["dependencies"]
+
+[project.scripts]
+morphogat = "morphogat.__main__:main"
+
+[tool.setuptools]
+packages = ["morphogat"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+morphogat = ["sources.csv"]

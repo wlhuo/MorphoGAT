@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying MorphoGAT manuscript."
+type: software
+title: "MorphoGAT: Morphology-Aware Graph Attention for Spatial Protein Inference"
+version: "0.1.0"
+authors:
+  - family-names: Huo
+    given-names: Weiliang
+  - family-names: Zhang
+    given-names: Qingchen
